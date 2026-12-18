@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "title": "Join ANDEVBD Community",
+  "message": "Join our Telegram channel for updates and announcements.",
+  "telegram": "https://t.me/andevbd",
+  "website": "https://andevbd.com",
+  "frequency": "daily",
+  "skipDelay": 2
+}
